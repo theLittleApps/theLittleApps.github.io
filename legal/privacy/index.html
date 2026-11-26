@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport" />
+  <title>
+    
+    IPAParser Privacy Policy 丨
+    
+
+    thelittleapps
+  </title>
+
+  
+  <link rel="shortcut icon" href="/logo.svg">
+  
+
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+  
+
+  <!-- 字体 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap" rel="stylesheet">
+
+  
+<link rel="stylesheet" href="/css/root.css">
+
+  
+<link rel="stylesheet" href="/css/style.css">
+
+  
+<link rel="stylesheet" href="/css/post.css">
+
+<meta name="generator" content="Hexo 7.3.0"></head>
+
+<body>
+  <header class="header">
+  <section class="header-container">
+    <a class="logo" href="/">The Little Apps</a>
+    <ul class="nav">
+      
+      <li><a href="/archives">blogs</a></li>
+      
+      <li><a href="/apps">apps</a></li>
+      
+      <li><a href="/about">about</a></li>
+      
+    </ul>
+  </section>
+</header>
+  <main class="main">
+    <article class="post">
+    
+  
+    <main class="post-content"><h1 id="IPAParser-Privacy-Policy"><a href="#IPAParser-Privacy-Policy" class="headerlink" title="IPAParser Privacy Policy"></a>IPAParser Privacy Policy</h1><p><a href="/legal/privacy/">English</a> · <a href="/tw/legal/privacy/">繁體中文</a> · <a href="/jp/legal/privacy/">日本語</a></p>
+<p>Last updated: November 26, 2026</p>
+<p>This policy explains how IPAParser, a macOS application provided by The Little Apps (“we”), handles data and how you can manage your data and permissions.</p>
+<h2 id="1-Our-approach-to-data"><a href="#1-Our-approach-to-data" class="headerlink" title="1. Our approach to data"></a>1. Our approach to data</h2><p>IPAParser inspects IPA files on your Mac and creates expiration reminders. No account registration is required. The app does not automatically send IPA files, parsing results, or reminder contents to us. It contains no advertising, cross-app tracking, usage analytics, or third-party crash-reporting SDKs. We do not sell data through the app or use it for advertising.</p>
+<p>Local processing, system-managed reminder synchronization, and email you choose to send us are separate situations described below.</p>
+<h2 id="2-IPA-files-you-provide"><a href="#2-IPA-files-you-provide" class="headerlink" title="2. IPA files you provide"></a>2. IPA files you provide</h2><p>When you drop an IPA file into the app, IPAParser reads it to display application information, an icon, provisioning profile details, and signing certificate information. Data processed may include the file name and path, app name, Bundle ID, version, build number, minimum operating system version, developer team name and identifier, profile name and dates, certificate name and expiration date, and entitlements.</p>
+<p>A provisioning profile may contain device identifiers or other identifying information. The app decodes the profile locally and calculates a device count from its device list; it does not upload this data to us. It does not execute code inside the IPA or modify the original file.</p>
+<p>Content needed for parsing is processed in memory. The app does not extract the entire IPA to disk or create a persistent parsing-history database. Resetting the view or quitting clears the viewing state currently retained by the app. This does not delete the original file or reminders already created, and does not constitute secure erasure of system memory or backups.</p>
+<h2 id="3-Reminders-permission-and-use"><a href="#3-Reminders-permission-and-use" class="headerlink" title="3. Reminders permission and use"></a>3. Reminders permission and use</h2><p>Only when you use the add-reminders feature does the app request full Reminders access through macOS, if needed. This permission allows reading and writing reminders, rather than adding only. The app reads existing entries to update expiration reminders and reduce duplicates. Declining permission does not prevent IPA inspection.</p>
+<p>The app reads available reminder lists and source information, selects an existing list by your configured name, or creates a new list. The default name is “App Certificates”. It reads the identifiers, titles, and notes of incomplete entries in the target list and matches related reminders using information such as the Bundle ID or title. Titles and notes of other incomplete entries in that list may therefore also be read locally for matching.</p>
+<p>Created or updated reminders may contain the app name, a distribution-type label, Bundle ID, team name and identifier, profile name, expiration time, reminder lead time, due date, and alarm. Reminder dates currently use the provisioning profile’s expiration date. Adding reminders again may update matching entries and delete entries identified as related duplicates, older-format entries, or entries that no longer match the selected reminder times. Changing the list name does not move or delete reminders in the previous list.</p>
+<h2 id="4-iCloud-account-synchronization-and-shared-lists"><a href="#4-iCloud-account-synchronization-and-shared-lists" class="headerlink" title="4. iCloud, account synchronization, and shared lists"></a>4. iCloud, account synchronization, and shared lists</h2><p>Reminders are stored in the macOS reminders database. The account that owns an existing list, or the source selected by the system for a new list, may be local, iCloud, or another supported account. If synchronization is enabled, the system or account provider may transmit reminder contents to other devices or servers. People with access to a shared list may also see this information.</p>
+<p>Your system, account, and list settings control this synchronization and sharing; it is not a transfer to The Little Apps. Apple’s services are subject to the <a target="_blank" rel="noopener" href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>. For other accounts, consult the provider’s policy. Before adding reminders involving confidential IPA information, check the target list’s account and sharing settings.</p>
+<h2 id="5-Local-settings-and-retention"><a href="#5-Local-settings-and-retention" class="headerlink" title="5. Local settings and retention"></a>5. Local settings and retention</h2><p>The app stores your chosen reminder list name in local macOS preferences for use on subsequent launches. You can change it in the app’s settings or select “Restore Default” and save to clear the custom name. The app does not upload this preference to us.</p>
+<p>Created reminders remain in Reminders until you delete them or the app updates or deletes matching entries when you use the feature again. Resetting the app view, revoking permission, or removing the app does not automatically delete those reminders. Local preferences may also remain after app removal. System or account settings and services govern the retention and deletion of backups.</p>
+<h2 id="6-Websites-email-and-Apple-services"><a href="#6-Websites-email-and-Apple-services" class="headerlink" title="6. Websites, email, and Apple services"></a>6. Websites, email, and Apple services</h2><p>Website and privacy policy links open through your system. Websites may receive an IP address, browser information, and similar data during ordinary web connections; consult the relevant website’s disclosures. This policy describes the app’s behavior and does not imply that external websites use no logs or cookies.</p>
+<p>“Contact Developer” opens an email composer with the app name, version, and build number in the subject. It does not automatically send email or attach an IPA, parsing results, or reminders. Only if you choose to send the message do we receive your sender address and any content or attachments you provide. We use these to respond, address your issue, and handle related support correspondence. Email providers also process message delivery and storage. Please do not send private keys, passwords, or unnecessary confidential information.</p>
+<p>Support correspondence is retained for as long as needed to address the issue, provide necessary follow-up, or meet applicable retention obligations. You may contact us to request deletion or ask about retention. The app has no separate analytics or crash-upload mechanism. Apple may collect macOS or App Store diagnostic or analytics information according to your settings and, where applicable, share it with developers under Apple’s policies and controls.</p>
+<h2 id="7-Third-party-components-and-safeguards"><a href="#7-Third-party-components-and-safeguards" class="headerlink" title="7. Third-party components and safeguards"></a>7. Third-party components and safeguards</h2><p>IPAParser uses ZIPFoundation to read ZIP-based IPA files locally; this component does not send files to a third-party service for this purpose. The app uses macOS App Sandbox and user-authorized read-only file access, and handles reminders through the system EventKit interface. These measures help limit access, but no device or system can be guaranteed completely secure.</p>
+<h2 id="8-Your-choices-and-data-controls"><a href="#8-Your-choices-and-data-controls" class="headerlink" title="8. Your choices and data controls"></a>8. Your choices and data controls</h2><ul>
+<li>You can inspect IPA files without using Reminders or granting its permission.</li>
+<li>Manage Reminders permission in the Privacy &amp; Security section of macOS System Settings; labels may vary by system version. Revoking access does not delete existing reminders.</li>
+<li>View, edit, or delete entries directly in the Reminders app, and manage list sharing and account synchronization there or in system settings.</li>
+<li>Restore the default list name in IPAParser settings and manage your original IPA files yourself.</li>
+<li>Contact the address below to ask about, correct, or request deletion of support information you voluntarily provided. Requests are handled according to applicable law and any necessary identity verification. We cannot remotely access or delete data held only on your device or in your reminders account.</li>
+</ul>
+<h2 id="9-Policy-updates"><a href="#9-Policy-updates" class="headerlink" title="9. Policy updates"></a>9. Policy updates</h2><p>We will update this policy and the date above when features or data practices change. Where applicable law requires it, we will also provide notice or obtain consent. Traditional Chinese, English, and Japanese versions are intended to describe the same data practices.</p>
+<h2 id="10-Contact-us"><a href="#10-Contact-us" class="headerlink" title="10. Contact us"></a>10. Contact us</h2><p>Developer: The Little Apps<br>Privacy and support email: <a href="mailto:developer@thelittleapps.com">developer@thelittleapps.com</a><br>Website: <a href="https://www.thelittleapps.com/">The Little Apps</a></p>
+</main>
+  </article>
+  
+<script src="/js/highlight.js"></script>
+
+  </main>
+  <footer class="footer">
+  
+  <span>Copyright © 2025 The Little Apps</span>
+  
+</footer>
+  
+<script src="/js/theme.js"></script>
+
+</body>
+
+</html>

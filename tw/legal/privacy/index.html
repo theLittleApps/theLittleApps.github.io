@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport" />
+  <title>
+    
+    IPAParser 隱私權政策 丨
+    
+
+    thelittleapps
+  </title>
+
+  
+  <link rel="shortcut icon" href="/logo.svg">
+  
+
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+  
+
+  <!-- 字体 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap" rel="stylesheet">
+
+  
+<link rel="stylesheet" href="/css/root.css">
+
+  
+<link rel="stylesheet" href="/css/style.css">
+
+  
+<link rel="stylesheet" href="/css/post.css">
+
+<meta name="generator" content="Hexo 7.3.0"></head>
+
+<body>
+  <header class="header">
+  <section class="header-container">
+    <a class="logo" href="/">The Little Apps</a>
+    <ul class="nav">
+      
+      <li><a href="/archives">blogs</a></li>
+      
+      <li><a href="/apps">apps</a></li>
+      
+      <li><a href="/about">about</a></li>
+      
+    </ul>
+  </section>
+</header>
+  <main class="main">
+    <article class="post">
+    
+  
+    <main class="post-content"><h1 id="IPAParser-隱私權政策"><a href="#IPAParser-隱私權政策" class="headerlink" title="IPAParser 隱私權政策"></a>IPAParser 隱私權政策</h1><p><a href="/legal/privacy/">English</a> · <a href="/tw/legal/privacy/">繁體中文</a> · <a href="/jp/legal/privacy/">日本語</a></p>
+<p>最後更新：2026 年 11 月 26 日</p>
+<p>本政策說明 The Little Apps（以下稱「我們」）提供的 macOS 應用程式 IPAParser 如何處理資料，以及您可以如何管理資料與權限。</p>
+<h2 id="1-我們的資料處理原則"><a href="#1-我們的資料處理原則" class="headerlink" title="1. 我們的資料處理原則"></a>1. 我們的資料處理原則</h2><p>IPAParser 是在您的 Mac 上檢視 IPA 檔案資訊及建立到期提醒的工具。您不需要註冊帳號。App 不會自動將 IPA 檔案、解析結果或提醒事項內容傳送給我們，也沒有廣告、跨 App 追蹤、使用行為分析或第三方當機回報 SDK。我們不會透過 App 販售資料或將資料用於廣告。</p>
+<p>本機處理資料、由系統同步提醒事項，以及您主動寄信聯絡我們，是不同的資料處理情境，詳述如下。</p>
+<h2 id="2-您提供的-IPA-檔案"><a href="#2-您提供的-IPA-檔案" class="headerlink" title="2. 您提供的 IPA 檔案"></a>2. 您提供的 IPA 檔案</h2><p>當您將 IPA 檔案拖入 App 時，IPAParser 會讀取該檔案，以顯示應用程式資訊、圖示、佈建描述檔（provisioning profile）及簽署憑證的相關資訊。處理的資料可能包括檔案名稱與路徑、App 名稱、Bundle ID、版本、建置編號、最低系統版本、開發團隊名稱與識別碼、描述檔名稱與日期、憑證名稱與到期日，以及權限設定（entitlements）。</p>
+<p>佈建描述檔可能包含裝置識別碼或其他識別資訊。App 會在本機解碼描述檔，並從裝置清單計算裝置數量；不會將這些資料上傳給我們。App 不會執行 IPA 內的程式，也不會修改原始 IPA。</p>
+<p>解析所需的內容在記憶體中處理，App 不會將整個 IPA 解壓縮至磁碟，也不會建立持久化的解析歷史資料庫。重設畫面或結束 App 會清除目前由 App 保留的檢視狀態；這不會刪除原始檔案或已建立的提醒事項，也不代表對系統記憶體或備份進行安全抹除。</p>
+<h2 id="3-提醒事項權限與用途"><a href="#3-提醒事項權限與用途" class="headerlink" title="3. 提醒事項權限與用途"></a>3. 提醒事項權限與用途</h2><p>只有在您使用新增提醒功能時，App 才會視需要透過 macOS 請求提醒事項完整存取權限。這項權限可允許讀寫提醒事項，而非僅新增；App 需要讀取既有項目，以更新到期提醒並減少重複項目。拒絕授權不會影響 IPA 解析功能。</p>
+<p>App 會讀取可用的提醒事項清單與來源資訊，依您設定的清單名稱選取既有清單，或建立新清單。預設名稱為「App Certificates」。App 會讀取目標清單中未完成項目的識別碼、標題及備註，透過 Bundle ID 或標題等資訊比對相關提醒。因此，該清單中其他未完成項目的標題與備註也可能在本機被讀取以進行比對。</p>
+<p>新增或更新的提醒可能包含 App 名稱、發行類型標籤、Bundle ID、團隊名稱與識別碼、描述檔名稱、到期時間、提醒提前天數、到期日期與鬧鈴。目前提醒時間以佈建描述檔的到期日計算。再次新增提醒時，App 可能更新比對到的項目，並刪除被判定為相關的重複項目、舊格式項目，或已不符合所選提醒時間的項目。修改清單名稱不會搬移或刪除舊清單中的提醒。</p>
+<h2 id="4-iCloud、帳號同步與共享清單"><a href="#4-iCloud、帳號同步與共享清單" class="headerlink" title="4. iCloud、帳號同步與共享清單"></a>4. iCloud、帳號同步與共享清單</h2><p>提醒事項儲存在 macOS 的提醒事項資料庫中。既有清單所屬的帳號，或建立新清單時系統選用的來源，可能是本機、iCloud 或其他支援的帳號。若該帳號啟用同步，提醒內容可能由系統或帳號服務提供者傳送至其他裝置或伺服器。若使用共享清單，具有清單存取權的人也可能看到相關資訊。</p>
+<p>這些同步與共享由您的系統、帳號和清單設定控制，並非將資料傳送給 The Little Apps。Apple 的服務適用於 <a target="_blank" rel="noopener" href="https://www.apple.com/tw/legal/privacy/">Apple 隱私權政策</a>；其他帳號服務請參閱其提供者的政策。若 IPA 涉及機密資訊，請先確認目標清單的帳號與共享設定。</p>
+<h2 id="5-本機設定與資料保存"><a href="#5-本機設定與資料保存" class="headerlink" title="5. 本機設定與資料保存"></a>5. 本機設定與資料保存</h2><p>App 會使用 macOS 的本機偏好設定儲存您指定的提醒事項清單名稱，讓下次啟動時可繼續使用。您可以在 App 設定中修改名稱，或按「回復預設」後儲存，以清除自訂名稱。App 不會將這項偏好設定上傳給我們。</p>
+<p>已建立的提醒會持續保存在提醒事項中，直到您刪除，或 App 在您再次操作時更新或刪除符合比對條件的項目。重設 App 畫面、撤銷權限或移除 App，都不會自動刪除已建立的提醒。本機偏好設定也可能在移除 App 後保留；系統或帳號備份的保存與刪除由相應設定及服務管理。</p>
+<h2 id="6-網站、電子郵件與-Apple-服務"><a href="#6-網站、電子郵件與-Apple-服務" class="headerlink" title="6. 網站、電子郵件與 Apple 服務"></a>6. 網站、電子郵件與 Apple 服務</h2><p>「瀏覽網站」及隱私政策連結會交由系統開啟。網站可能因一般網頁連線收到 IP 位址、瀏覽器資訊等資料；網站服務的資料處理應以該網站的說明為準。本政策描述 App 的處理行為，不表示外部網站不會使用記錄或 Cookie。</p>
+<p>「聯絡開發者」會開啟電子郵件撰寫視窗，並在主旨帶入 App 名稱、版本與建置編號；不會自動寄信或附加 IPA、解析結果及提醒事項。只有您決定寄出後，我們才會收到寄件地址及您提供的內容或附件，並用於回覆、處理問題及相關支援往來。郵件服務提供者也會處理郵件的傳送與儲存。請勿寄送私鑰、密碼或不必要的機密資料。</p>
+<p>支援往來會在處理問題、必要後續聯繫或適用保存義務所需期間保留；您可聯絡我們請求刪除或詢問保存情形。App 本身沒有獨立的分析或當機上傳機制；macOS、App Store 的診斷或分析資料可能由 Apple 依您的設定收集，並在適用情況下分享給開發者，其處理依 Apple 的政策與控制項進行。</p>
+<h2 id="7-第三方元件與安全措施"><a href="#7-第三方元件與安全措施" class="headerlink" title="7. 第三方元件與安全措施"></a>7. 第三方元件與安全措施</h2><p>IPAParser 使用 ZIPFoundation 在本機讀取 ZIP 格式的 IPA，該元件不會為此將檔案傳送至第三方服務。App 使用 macOS App Sandbox 與使用者授權的唯讀檔案存取，並透過系統 EventKit 介面處理提醒事項。這些措施有助於限制存取範圍，但不能保證任何裝置或系統絕對安全。</p>
+<h2 id="8-您的選擇與資料管理"><a href="#8-您的選擇與資料管理" class="headerlink" title="8. 您的選擇與資料管理"></a>8. 您的選擇與資料管理</h2><ul>
+<li>不使用提醒功能，或拒絕其權限，仍可檢視 IPA。</li>
+<li>您可在 macOS「系統設定」的「隱私權與安全性」中管理提醒事項權限；名稱可能因系統版本而異。撤銷權限不會刪除既有提醒。</li>
+<li>您可直接在「提醒事項」App 中檢視、修改或刪除相關項目，並管理清單共享與帳號同步。</li>
+<li>您可在 IPAParser 設定中恢復預設清單名稱，並自行管理原始 IPA 檔案。</li>
+<li>若要查詢、更正或刪除您主動提供給我們的支援資料，請使用下方信箱聯絡。依適用法律及必要的身分確認處理請求；我們無法遠端讀取或刪除僅存在您裝置或提醒事項帳號中的資料。</li>
+</ul>
+<h2 id="9-政策更新"><a href="#9-政策更新" class="headerlink" title="9. 政策更新"></a>9. 政策更新</h2><p>當功能或資料處理方式改變時，我們會更新本政策及頁首日期；如適用法律要求，也會提供必要通知或取得同意。本政策提供繁體中文、英文及日文版本，旨在傳達相同的資料處理方式。</p>
+<h2 id="10-聯絡我們"><a href="#10-聯絡我們" class="headerlink" title="10. 聯絡我們"></a>10. 聯絡我們</h2><p>開發者：The Little Apps<br>隱私與支援信箱：<a href="mailto:developer@thelittleapps.com">developer@thelittleapps.com</a><br>網站：<a href="https://www.thelittleapps.com/">The Little Apps</a></p>
+</main>
+  </article>
+  
+<script src="/js/highlight.js"></script>
+
+  </main>
+  <footer class="footer">
+  
+  <span>Copyright © 2025 The Little Apps</span>
+  
+</footer>
+  
+<script src="/js/theme.js"></script>
+
+</body>
+
+</html>
