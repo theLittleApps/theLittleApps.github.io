@@ -316,3 +316,16 @@ ol li {
   margin: 0.4em 0;
   line-height: 1.7;
 }
+
+/* "Coming soon" badge on the apps page, used until an app has a store link */
+.coming-soon-badge {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #d32f2f;
+  color: #fff;
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 1.05em;
+  letter-spacing: 0.05em;
+  line-height: 1.4;
+}
